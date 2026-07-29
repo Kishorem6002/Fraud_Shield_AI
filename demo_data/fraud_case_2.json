@@ -1,0 +1,41 @@
+{
+    "scenario": {
+        "id": "fraud_case_2",
+        "title": "Fake Investment UPI Scam",
+        "fraud_type": "Investment Scam",
+        "description": "A customer is pushed to transfer money to an unverified investment account promising guaranteed high returns."
+    },
+    "payment": {
+        "customer_name": "Manikandan",
+        "account_holder": "Manikandan",
+        "registered_email": "manikandan78raj@gmail.com",
+        "upi_id": "manikandan@oksbi",
+        "sender": "manikandan@oksbi",
+        "receiver": "quickprofit-invest@ybl",
+        "receiver_name": "Quick Profit Advisory",
+        "amount": 125000,
+        "currency": "INR",
+        "merchant": "Quick Profit Advisory",
+        "payment_method": "UPI",
+        "timestamp": "2026-07-29T14:15:00+05:30",
+        "location": "Mumbai, Maharashtra",
+        "description": "Investment activation fee for guaranteed intraday and crypto returns.",
+        "sms": "Congratulations! Your premium crypto investment slot is approved. Pay the activation fee now to receive guaranteed 3x returns today. Delay will cancel your profit booking.",
+        "whatsapp_chat": "Advisor: Sir this is a limited SEBI verified opportunity.\nAdvisor: Transfer the activation fee now.\nAdvisor: You will get 3x returns before market close.\nCustomer: Is this safe?\nAdvisor: 100 percent guaranteed. Do not miss this slot."
+    },
+    "device": {
+        "device_id": "AARAV-IOS-12",
+        "os": "iOS",
+        "browser": "Safari",
+        "ip_location": "Mumbai, India",
+        "vpn": false,
+        "rooted": false,
+        "new_device": false,
+        "sim_recently_changed": false,
+        "last_login_minutes_ago": 18,
+        "trusted_device": true
+    },
+    "message": "Congratulations! Your premium crypto investment slot is approved. Pay the activation fee now to receive guaranteed 3x returns today. Delay will cancel your profit booking."
+}
+
+

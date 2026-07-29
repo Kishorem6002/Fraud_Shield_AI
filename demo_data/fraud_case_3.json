@@ -1,0 +1,39 @@
+{
+  "scenario": {
+    "id": "legit_case_1",
+    "title": "Legitimate Mutual Fund SIP Investment",
+    "fraud_type": "None",
+    "description": "A customer is initiating a standard mutual fund lump-sum investment via a regulated investment platform."
+  },
+  "payment": {
+    "customer_name": "Kishore",
+    "account_holder": "Kishore",
+    "registered_email": "kishore.m2024it@sece.ac.in",
+    "upi_id": "manikandan@oksbi",
+    "sender": "manikandan@oksbi",
+    "receiver": "groww.mutualfunds@icici",
+    "receiver_name": "Groww Investment Services",
+    "amount": 25000,
+    "currency": "INR",
+    "merchant": "Groww - Nextbillion Technology",
+    "payment_method": "UPI",
+    "timestamp": "2026-07-29T14:15:00+05:30",
+    "location": "Mumbai, Maharashtra",
+    "description": "Lump-sum investment in HDFC Nifty 50 Index Fund.",
+    "sms": "Your UPI payment request of INR 25,000 for Groww Mutual Funds order #GRW893241 is pending. Authorize via your UPI app.",
+    "whatsapp_chat": null
+  },
+  "device": {
+    "device_id": "AARAV-IOS-12",
+    "os": "iOS",
+    "browser": "Safari",
+    "ip_location": "Mumbai, India",
+    "vpn": false,
+    "rooted": false,
+    "new_device": false,
+    "sim_recently_changed": false,
+    "last_login_minutes_ago": 18,
+    "trusted_device": true
+  },
+  "message": "Your UPI payment request of INR 25,000 for Groww Mutual Funds order #GRW893241 is pending. Authorize via your UPI app."
+}

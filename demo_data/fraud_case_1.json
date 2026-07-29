@@ -1,0 +1,39 @@
+{
+    "scenario": {
+        "id": "fraud_case_1",
+        "title": "RBI KYC OTP Phishing",
+        "fraud_type": "OTP Scam",
+        "description": "A fraudster impersonates RBI support and pressures the customer to share an OTP before a high-value UPI payment."
+    },
+    "payment": {
+        "customer_name": "Kishore M",
+        "account_holder": "Kishore M",
+        "registered_email": "mkishore0846@gmail.com",
+        "upi_id": "kishore@oksbi",
+        "sender": "kishore@oksbi",
+        "receiver": "unverified-payee@ybl",
+        "receiver_name": "Unknown Payee",
+        "amount": 50000,
+        "currency": "INR",
+        "merchant": "Unverified UPI Payee",
+        "payment_method": "UPI",
+        "timestamp": "2026-07-29T10:30:00+05:30",
+        "location": "Bengaluru, Karnataka",
+        "description": "Urgent KYC verification payment requested by unknown support caller.",
+        "sms": "Dear Customer,\n\nYour RBI KYC has expired.\n\nYour account will be blocked within 30 minutes.\n\nShare the OTP immediately to verify your account.\n\nFailure to verify will suspend your UPI.\n\n-RBI Support",
+        "call_transcript": "Hello Sir,\n\nThis is RBI KYC Department.\n\nYour account is under verification.\n\nPlease share the OTP immediately.\n\nOtherwise your account will be blocked."
+    },
+    "device": {
+        "device_id": "KISHORE-ANDROID-01",
+        "os": "Android",
+        "browser": "Chrome",
+        "ip_location": "Bengaluru, India",
+        "vpn": true,
+        "rooted": false,
+        "new_device": true,
+        "sim_recently_changed": true,
+        "last_login_minutes_ago": 4,
+        "trusted_device": false
+    },
+    "message": "Dear Customer,\n\nYour RBI KYC has expired.\n\nYour account will be blocked within 30 minutes.\n\nShare the OTP immediately to verify your account.\n\nFailure to verify will suspend your UPI.\n\n-RBI Support"
+}
