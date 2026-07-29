@@ -1,0 +1,38 @@
+{
+    "scenario": {
+        "id": "fraud_case_2",
+        "title": "Fake Investment UPI Scam",
+        "fraud_type": "Investment Scam",
+        "description": "The customer was persuaded to transfer a large amount to an unverified investment account promising unrealistic guaranteed returns."
+    },
+    "payment": {
+        "customer_name": "Manikandan",
+        "account_holder": "Manikandan",
+        "registered_email": "manikandan78raj@gmail.com",
+        "upi_id": "manikandan@oksbi",
+        "sender": "manikandan@oksbi",
+        "receiver": "profitmax-invest@ibl",
+        "receiver_name": "ProfitMax Wealth Advisory",
+        "amount": 185000,
+        "currency": "INR",
+        "merchant": "ProfitMax Wealth Advisory",
+        "payment_method": "UPI",
+        "timestamp": "2026-07-29T21:47:00+05:30",
+        "location": "Mumbai, Maharashtra",
+        "description": "Investment activation fee for guaranteed cryptocurrency and intraday trading profits.",
+        "sms": "Congratulations! Your VIP investment account has been approved. Complete the activation payment immediately to unlock guaranteed 5X returns today. This offer expires in 30 minutes.",
+        "whatsapp_chat": "Advisor: Congratulations! You have been selected for our VIP investment program.\nAdvisor: This opportunity is available only today.\nAdvisor: Pay the activation fee immediately to secure your slot.\nAdvisor: Our investors receive guaranteed profits before market close.\nCustomer: Is this SEBI approved?\nAdvisor: Absolutely. Thousands of clients have already earned profits. Don't miss this opportunity."
+    },
+    "device": {
+        "device_id": "AARAV-IOS-12",
+        "os": "iOS",
+        "browser": "Safari",
+        "ip_location": "Mumbai, India",
+        "vpn": false,
+        "rooted": false,
+        "new_device": false,
+        "sim_recently_changed": false,
+        "last_login_minutes_ago": 8,
+        "trusted_device": true
+    }
+}
