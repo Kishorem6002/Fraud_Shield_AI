@@ -1,0 +1,10 @@
+google-genai
+groq
+python-dotenv
+pydantic
+pydantic-settings
+requests
+rich
+colorama
+fastapi
+uvicorn
